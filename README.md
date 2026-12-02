@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=K%20SRIJAI&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=SK24%20%C2%B7%20I%20build%20tools%2C%20games%20%26%20AI%20safety%20that%20actually%20ship&descSize=18&descAlignY=58&animation=fadeIn" alt="K SRIJAI header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=K%20SRIJAI&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=SK24%20-%20Products%20that%20actually%20ship&descSize=20&descAlignY=58&animation=fadeIn" alt="K SRIJAI header" />
 </p>
 
 <p align="center">
