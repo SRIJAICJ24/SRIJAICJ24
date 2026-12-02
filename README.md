@@ -177,27 +177,19 @@ A clean-room, isomorphic MPE instrument with a **physical-modelling string engin
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SRIJAICJ24&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRIJAICJ24&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SRIJAICJ24&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SRIJAICJ24&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SRIJAICJ24&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
 ### 📌 Pinned open-source
 
 <p align="center">
-  <a href="https://github.com/SRIJAICJ24/tainttrail"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SRIJAICJ24&repo=tainttrail&theme=tokyonight&hide_border=true" alt="TaintTrail repo card" /></a>
-  <a href="https://github.com/SRIJAICJ24/gtmos-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SRIJAICJ24&repo=gtmos-&theme=tokyonight&hide_border=true" alt="GoPilot repo card" /></a>
+  <a href="https://github.com/SRIJAICJ24/tainttrail"><img src="./profile/pin-tainttrail.svg" alt="TaintTrail repo card" /></a>
+  <a href="https://github.com/SRIJAICJ24/gtmos-"><img src="./profile/pin-gopilot.svg" alt="GoPilot repo card" /></a>
 </p>
 
 ---
